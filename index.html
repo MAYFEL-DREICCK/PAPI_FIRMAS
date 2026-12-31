@@ -367,7 +367,7 @@
     <header>
       <div>
         <h1>Firmador Papi Mayfel de PDF</h1>
-        <p>Las firmas se guardan solo en esta PC; el enlace siempre inicia vacío en cada equipo nuevo.</p>
+        <p>Las firmas no se divulgas en internet p manito, no te alokes</p>
       </div>
       <div class="badge-wrap">
         <span class="badge local">Solo local en esta PC</span>
@@ -1664,7 +1664,7 @@
       });
 
       resetBtn.addEventListener('click', async () => {
-        if (!confirm('¿Borrar las firmas, nombres y ajustes guardados en esta PC?')) return;
+        if (!confirm('¿quieres borrar las firmas manito?¿seguro?')) return;
         saveQueue = saveQueue.then(async () => {
           try { localStorage.removeItem(STORAGE_KEY); } catch (e) {}
           try { await idbDelete(); } catch (e) {}
@@ -1675,7 +1675,7 @@
         activeIndex = 0;
         await refreshConfigUI();
         toggleConfig(true);
-        setStatus('Se borraron las firmas de esta PC. Las casillas quedaron vacías.', 'info');
+        setStatus('Se borraron las firmas de esta PC, estan vacios! cabeza hueca', 'info');
       });
 
       // Inicializar cargando únicamente lo que exista en ESTA PC (si es nueva, todo inicia vacío)
